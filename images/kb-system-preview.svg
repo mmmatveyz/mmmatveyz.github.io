@@ -1,0 +1,177 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" width="1280" height="720" role="img" aria-label="Архитектура базы знаний Obsidian и Telegram-коллектора tg-kb-inbox">
+  <defs>
+    <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <path d="M 24 0 L 0 0 0 24" fill="none" stroke="rgba(148,163,184,0.06)" stroke-width="1"/>
+    </pattern>
+    <linearGradient id="accentGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#10b981"/>
+      <stop offset="100%" stop-color="#38bdf8"/>
+    </linearGradient>
+    <marker id="arrowGreen" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto">
+      <path d="M0,1 L9,5 L0,9 Z" fill="#10b981"/>
+    </marker>
+    <marker id="arrowBlue" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto">
+      <path d="M0,1 L9,5 L0,9 Z" fill="#38bdf8"/>
+    </marker>
+  </defs>
+
+  <!-- Canvas & Technical Grid -->
+  <rect width="1280" height="720" fill="#080b11"/>
+  <rect width="1280" height="720" fill="url(#grid)"/>
+
+  <!-- Top Telemetry Bar -->
+  <rect x="44" y="36" width="1192" height="52" rx="10" fill="#0f172a" stroke="#1e293b" stroke-width="1.5"/>
+  <circle cx="72" cy="62" r="5" fill="#10b981"/>
+  <text x="90" y="67" fill="#f8fafc" font-family="'JetBrains Mono', Consolas, monospace" font-size="16" font-weight="600">KNOWLEDGE OPS // TG-KB-INBOX + OBSIDIAN VAULT</text>
+  <rect x="1032" y="48" width="184" height="28" rx="6" fill="rgba(16,185,129,0.1)" stroke="rgba(16,185,129,0.35)" stroke-width="1"/>
+  <text x="1124" y="67" text-anchor="middle" fill="#10b981" font-family="'JetBrains Mono', Consolas, monospace" font-size="13" font-weight="600">PIPELINE ACTIVE</text>
+
+  <!-- PANEL 1: Telegram Group (Topics) -->
+  <g transform="translate(44, 120)">
+    <rect width="340" height="476" rx="14" fill="#0f172a" stroke="#1e293b" stroke-width="1.5"/>
+    <rect width="340" height="48" rx="14" fill="#131c31"/>
+    <rect y="34" width="340" height="14" fill="#131c31"/>
+    <line x1="0" y1="48" x2="340" y2="48" stroke="#1e293b" stroke-width="1"/>
+    <circle cx="24" cy="24" r="7" fill="#38bdf8"/>
+    <text x="42" y="29" fill="#f8fafc" font-family="'Inter', system-ui, sans-serif" font-size="16" font-weight="600">Telegram Topics</text>
+    <text x="320" y="29" text-anchor="end" fill="#64748b" font-family="'JetBrains Mono', monospace" font-size="12">10 threads</text>
+
+    <!-- Thread Items -->
+    <g transform="translate(20, 72)">
+      <rect width="300" height="58" rx="8" fill="#080b11" stroke="#1e293b" stroke-width="1"/>
+      <text x="14" y="24" fill="#38bdf8" font-family="'JetBrains Mono', monospace" font-size="13" font-weight="600"># ЧПУ / Силовые машины</text>
+      <text x="14" y="44" fill="#94a3b8" font-family="'Inter', sans-serif" font-size="12">Заметки по стойкам + фото шкафа</text>
+      <rect x="252" y="16" width="34" height="24" rx="12" fill="rgba(16,185,129,0.12)" stroke="rgba(16,185,129,0.35)"/>
+      <text x="269" y="33" text-anchor="middle" fill="#10b981" font-family="'Inter', sans-serif" font-size="13">OK</text>
+    </g>
+
+    <g transform="translate(20, 144)">
+      <rect width="300" height="58" rx="8" fill="#080b11" stroke="#1e293b" stroke-width="1"/>
+      <text x="14" y="24" fill="#10b981" font-family="'JetBrains Mono', monospace" font-size="13" font-weight="600"># OpenIsland / WPF</text>
+      <text x="14" y="44" fill="#94a3b8" font-family="'Inter', sans-serif" font-size="12">Идеи релиза + логи багов</text>
+      <rect x="252" y="16" width="34" height="24" rx="12" fill="rgba(16,185,129,0.12)" stroke="rgba(16,185,129,0.35)"/>
+      <text x="269" y="33" text-anchor="middle" fill="#10b981" font-family="'Inter', sans-serif" font-size="13">OK</text>
+    </g>
+
+    <g transform="translate(20, 216)">
+      <rect width="300" height="58" rx="8" fill="#080b11" stroke="#1e293b" stroke-width="1"/>
+      <text x="14" y="24" fill="#a78bfa" font-family="'JetBrains Mono', monospace" font-size="13" font-weight="600"># Портфолио / VoltGroup</text>
+      <text x="14" y="44" fill="#94a3b8" font-family="'Inter', sans-serif" font-size="12">Задачи сайта и калькулятора</text>
+      <rect x="252" y="16" width="34" height="24" rx="12" fill="rgba(16,185,129,0.12)" stroke="rgba(16,185,129,0.35)"/>
+      <text x="269" y="33" text-anchor="middle" fill="#10b981" font-family="'Inter', sans-serif" font-size="13">OK</text>
+    </g>
+
+    <!-- Bottom Status Box -->
+    <g transform="translate(20, 304)">
+      <rect width="300" height="148" rx="10" fill="rgba(56,189,248,0.05)" stroke="rgba(56,189,248,0.22)" stroke-width="1"/>
+      <text x="16" y="28" fill="#38bdf8" font-family="'JetBrains Mono', monospace" font-size="13" font-weight="600">MOBILE CAPTURE</text>
+      <text x="16" y="56" fill="#cbd5e1" font-family="'Inter', sans-serif" font-size="13">• Long Polling 24/7 без Webhook</text>
+      <text x="16" y="82" fill="#cbd5e1" font-family="'Inter', sans-serif" font-size="13">• Поддержка альбомов и фото</text>
+      <text x="16" y="108" fill="#cbd5e1" font-family="'Inter', sans-serif" font-size="13">• Маппинг thread_id -&gt; тег проекта</text>
+      <text x="16" y="134" fill="#10b981" font-family="'JetBrains Mono', monospace" font-size="12">Ack: 👍 reaction after GitHub commit</text>
+    </g>
+  </g>
+
+  <!-- Arrow 1 -> 2 -->
+  <line x1="388" y1="358" x2="454" y2="358" stroke="#10b981" stroke-width="2.5" stroke-dasharray="6 4" marker-end="url(#arrowGreen)"/>
+  <text x="421" y="344" text-anchor="middle" fill="#10b981" font-family="'JetBrains Mono', monospace" font-size="11">BOT API</text>
+
+  <!-- PANEL 2: Docker Worker (VPS-NL2) -->
+  <g transform="translate(464, 120)">
+    <rect width="352" height="476" rx="14" fill="#0f172a" stroke="#10b981" stroke-opacity="0.45" stroke-width="1.5"/>
+    <rect width="352" height="48" rx="14" fill="#131c31"/>
+    <rect y="34" width="352" height="14" fill="#131c31"/>
+    <line x1="0" y1="48" x2="352" y2="48" stroke="#1e293b" stroke-width="1"/>
+    <circle cx="24" cy="24" r="7" fill="#10b981"/>
+    <text x="42" y="29" fill="#f8fafc" font-family="'Inter', system-ui, sans-serif" font-size="16" font-weight="600">Docker Worker (VPS)</text>
+    <text x="332" y="29" text-anchor="end" fill="#10b981" font-family="'JetBrains Mono', monospace" font-size="12">Alpine</text>
+
+    <!-- Core Module Box -->
+    <g transform="translate(20, 72)">
+      <rect width="312" height="122" rx="10" fill="#080b11" stroke="#1e293b" stroke-width="1"/>
+      <text x="16" y="28" fill="#f8fafc" font-family="'JetBrains Mono', monospace" font-size="14" font-weight="600">tg-kb-inbox / bot.py</text>
+      <text x="16" y="54" fill="#94a3b8" font-family="'JetBrains Mono', monospace" font-size="12">Python 3.12 · Zero external deps</text>
+      <rect x="16" y="72" width="132" height="32" rx="6" fill="rgba(16,185,129,0.1)" stroke="rgba(16,185,129,0.3)"/>
+      <text x="82" y="93" text-anchor="middle" fill="#10b981" font-family="'JetBrains Mono', monospace" font-size="12">urllib.request</text>
+      <rect x="160" y="72" width="136" height="32" rx="6" fill="rgba(56,189,248,0.1)" stroke="rgba(56,189,248,0.3)"/>
+      <text x="228" y="93" text-anchor="middle" fill="#38bdf8" font-family="'JetBrains Mono', monospace" font-size="12">threading / ACL</text>
+    </g>
+
+    <!-- GitHub Contents API Box -->
+    <g transform="translate(20, 214)">
+      <rect width="312" height="126" rx="10" fill="#080b11" stroke="#1e293b" stroke-width="1"/>
+      <text x="16" y="28" fill="#38bdf8" font-family="'JetBrains Mono', monospace" font-size="13" font-weight="600">GITHUB CONTENTS API</text>
+      <text x="16" y="56" fill="#e2e8f0" font-family="'JetBrains Mono', monospace" font-size="12">PUT /repos/.../contents/inbox.md</text>
+      <text x="16" y="80" fill="#e2e8f0" font-family="'JetBrains Mono', monospace" font-size="12">PUT /repos/.../assets/inbox/*.jpg</text>
+      <text x="16" y="106" fill="#64748b" font-family="'Inter', sans-serif" font-size="12">Атомарное обновление с SHA-проверкой</text>
+    </g>
+
+    <!-- Security / Env Box -->
+    <g transform="translate(20, 360)">
+      <rect width="312" height="92" rx="10" fill="rgba(16,185,129,0.05)" stroke="rgba(16,185,129,0.22)" stroke-width="1"/>
+      <text x="16" y="28" fill="#10b981" font-family="'JetBrains Mono', monospace" font-size="13" font-weight="600">ISOLATION &amp; SYNC</text>
+      <text x="16" y="54" fill="#cbd5e1" font-family="'Inter', sans-serif" font-size="12">• Whitelist user_id + .env (chmod 600)</text>
+      <text x="16" y="76" fill="#cbd5e1" font-family="'Inter', sans-serif" font-size="12">• Obsidian Git pull/push каждые 10 мин</text>
+    </g>
+  </g>
+
+  <!-- Arrow 2 -> 3 -->
+  <line x1="820" y1="358" x2="886" y2="358" stroke="#38bdf8" stroke-width="2.5" stroke-dasharray="6 4" marker-end="url(#arrowBlue)"/>
+  <text x="853" y="344" text-anchor="middle" fill="#38bdf8" font-family="'JetBrains Mono', monospace" font-size="11">GIT</text>
+
+  <!-- PANEL 3: Obsidian Vault & AI Skill -->
+  <g transform="translate(896, 120)">
+    <rect width="340" height="476" rx="14" fill="#0f172a" stroke="#1e293b" stroke-width="1.5"/>
+    <rect width="340" height="48" rx="14" fill="#131c31"/>
+    <rect y="34" width="340" height="14" fill="#131c31"/>
+    <line x1="0" y1="48" x2="340" y2="48" stroke="#1e293b" stroke-width="1"/>
+    <circle cx="24" cy="24" r="7" fill="#a78bfa"/>
+    <text x="42" y="29" fill="#f8fafc" font-family="'Inter', system-ui, sans-serif" font-size="16" font-weight="600">Obsidian &amp; AI Skill</text>
+    <text x="320" y="29" text-anchor="end" fill="#64748b" font-family="'JetBrains Mono', monospace" font-size="12">Vault</text>
+
+    <!-- Mini Knowledge Graph -->
+    <g transform="translate(20, 72)">
+      <rect width="300" height="202" rx="10" fill="#080b11" stroke="#1e293b" stroke-width="1"/>
+      <text x="16" y="26" fill="#94a3b8" font-family="'JetBrains Mono', monospace" font-size="12">GRAPH VIEW // WIKILINKS</text>
+
+      <!-- Graph Edges -->
+      <line x1="150" y1="112" x2="72" y2="68" stroke="#334155" stroke-width="2"/>
+      <line x1="150" y1="112" x2="232" y2="68" stroke="#334155" stroke-width="2"/>
+      <line x1="150" y1="112" x2="68" y2="158" stroke="#334155" stroke-width="2"/>
+      <line x1="150" y1="112" x2="234" y2="158" stroke="#334155" stroke-width="2"/>
+      <line x1="72" y1="68" x2="68" y2="158" stroke="rgba(16,185,129,0.35)" stroke-width="1.5"/>
+
+      <!-- Center Node -->
+      <circle cx="150" cy="112" r="24" fill="#131c31" stroke="#10b981" stroke-width="2"/>
+      <text x="150" y="116" text-anchor="middle" fill="#f8fafc" font-family="'JetBrains Mono', monospace" font-size="11" font-weight="600">_index</text>
+
+      <!-- Outer Nodes -->
+      <circle cx="72" cy="68" r="14" fill="#0f172a" stroke="#38bdf8" stroke-width="2"/>
+      <text x="72" y="48" text-anchor="middle" fill="#cbd5e1" font-family="'JetBrains Mono', monospace" font-size="11">projects/</text>
+
+      <circle cx="232" cy="68" r="14" fill="#0f172a" stroke="#a78bfa" stroke-width="2"/>
+      <text x="232" y="48" text-anchor="middle" fill="#cbd5e1" font-family="'JetBrains Mono', monospace" font-size="11">decisions/</text>
+
+      <circle cx="68" cy="158" r="14" fill="#0f172a" stroke="#f59e0b" stroke-width="2"/>
+      <text x="68" y="185" text-anchor="middle" fill="#cbd5e1" font-family="'JetBrains Mono', monospace" font-size="11">fixes/</text>
+
+      <circle cx="234" cy="158" r="14" fill="#0f172a" stroke="#10b981" stroke-width="2"/>
+      <text x="234" y="185" text-anchor="middle" fill="#cbd5e1" font-family="'JetBrains Mono', monospace" font-size="11">patterns/</text>
+    </g>
+
+    <!-- AI Progressive Disclosure Box -->
+    <g transform="translate(20, 294)">
+      <rect width="300" height="158" rx="10" fill="rgba(167,139,250,0.06)" stroke="rgba(167,139,250,0.28)" stroke-width="1"/>
+      <text x="16" y="28" fill="#a78bfa" font-family="'JetBrains Mono', monospace" font-size="13" font-weight="600">AI AGENT CONTEXT</text>
+      <text x="16" y="56" fill="#cbd5e1" font-family="'Inter', sans-serif" font-size="12">1. Чтение _index.md (progressive load)</text>
+      <text x="16" y="82" fill="#cbd5e1" font-family="'Inter', sans-serif" font-size="12">2. Загрузка карточки проекта по задаче</text>
+      <text x="16" y="108" fill="#cbd5e1" font-family="'Inter', sans-serif" font-size="12">3. Разбор inbox.md по карточкам</text>
+      <text x="16" y="136" fill="#10b981" font-family="'JetBrains Mono', monospace" font-size="12">Token-efficient · Cross-device sync</text>
+    </g>
+  </g>
+
+  <!-- Bottom Footer Strip -->
+  <rect x="44" y="628" width="1192" height="56" rx="10" fill="#0f172a" stroke="#1e293b" stroke-width="1.5"/>
+  <rect x="44" y="628" width="6" height="56" rx="3" fill="url(#accentGrad)"/>
+  <text x="70" y="661" fill="#cbd5e1" font-family="'JetBrains Mono', monospace" font-size="14">STACK: PYTHON 3.12 STDLIB · DOCKER ALPINE · GITHUB CONTENTS API · OBSIDIAN VAULT · GLOBAL AI SKILL</text>
+</svg>

@@ -100,15 +100,52 @@ document.addEventListener('DOMContentLoaded', () => {
             desc: 'Инструмент автоматизации фиксации рабочего времени и генерации официальных отчетов для бухгалтерии.',
             extra: '<strong>Архитектура и особенности:</strong> Бот парсит сообщения из рабочего чата, автоматически распознавая смены, перерывы и сверхурочные часы сотрудников. С помощью библиотеки openpyxl на выходе формируется готовый табель учета рабочего времени в формате Excel, экономящий часы рутинной работы.'
         },
+        'OpenIsland': {
+            title: 'OpenIsland',
+            tech: ['C# / .NET 10', 'WPF / XAML', 'HLSL Shader', 'xUnit (104 теста)', 'GitHub Actions'],
+            desc: 'Нативный Dynamic Island для Windows 10/11 с дизайном Liquid Glass, пружинной физикой и интеграцией ИИ-агентов.',
+            extra: '<strong>Архитектура и ключевые модули:</strong><br>' +
+            '• <strong>Liquid Glass &amp; 60 fps:</strong> кастомный HLSL-шейдер преломления и физика <code>Morph / RubberStack / JellySlider</code>.<br>' +
+            '• <strong>Медиа и система:</strong> SMTC-плеер, живой WASAPI FFT-эквалайзер, погода MET Norway, системный монитор, буфер, OCR и полка файлов.<br>' +
+            '• <strong>AI Hub и безопасность:</strong> интеграция с OpenCode, Claude Code и Codex через локальный мост хуков, шифрование токенов через Windows DPAPI и автообновление по SHA-256.<br><br>' +
+            '<a href="https://github.com/mmmatveyz/OpenIsland" target="_blank" rel="noopener noreferrer" style="color: var(--accent-secondary); text-decoration: underline; font-weight: 500;">Репозиторий OpenIsland на GitHub &rarr;</a>'
+        },
         'VoltGroup': {
             title: 'VoltGroup',
-            tech: ['JavaScript', 'Telegram API', 'Калькулятор смет', 'HTML5 / CSS3', 'SEO'],
-            desc: 'Веб-платформа для компании VoltGroup (Санкт-Петербург) с интерактивным расчётом стоимости работ и сквозной автоматизацией процессов.',
-            extra: '<strong>Инженерные решения и ключевой функционал:</strong><br>' +
-            '• <strong>Сложный калькулятор смет:</strong> интерактивный алгоритм расчёта стоимости электромонтажа в зависимости от площади, типа помещения, количества точек и материалов.<br>' +
-            '• <strong>Интеграция с Telegram-ботом:</strong> мгновенное уведомление мастеров в рабочий чат при отправке заявки или готового расчёта с сайта.<br>' +
-            '• <strong>Ведение карточек объектов:</strong> структура для наглядной презентации выполненных объектов с этапами работ и техническими деталями.<br><br>' +
+            tech: ['HTML5 / CSS3 / JS', 'Python / Flask', 'Google Sheets CRM', 'Cloudinary', 'Telegram API'],
+            desc: 'Коммерческая веб-платформа (v4.7) для электромонтажа и промавтоматизации в СПб/ЛО с интерактивным DIN-щитом и CRM-ботом.',
+            extra: '<strong>Инженерные решения и функционал:</strong><br>' +
+            '• <strong>Калькулятор и документы:</strong> расчёт по 81 позиции прайса с автоматической генерацией КП, договора, сметы и акта.<br>' +
+            '• <strong>CRM-бот и личный кабинет:</strong> бэкенд на Python/Flask + gspread (Google Таблицы), загрузка фотоотчётов в Cloudinary и сквозная UTM-атрибуция.<br>' +
+            '• <strong>Качество и надёжность:</strong> 66 автопроверок перед релизом и чистый статический фронтенд без сборщиков.<br><br>' +
             '<a href="https://voltgroup-spb.ru" target="_blank" rel="noopener noreferrer" style="color: var(--accent-secondary); text-decoration: underline; font-weight: 500;">Перейти на voltgroup-spb.ru &rarr;</a>'
+        },
+        'FitnesAssistantBot': {
+            title: 'FitnesAssistantBot',
+            tech: ['Python 3.12', 'Aiogram 3', 'SQLAlchemy 2', 'SQLite WAL', 'OpenAI SDK', 'ЮKassa / Docker'],
+            desc: 'Telegram-бот ИИ-фитнес-тренер и дневник питания с распознаванием еды по фото (Food Vision AI).',
+            extra: '<strong>Архитектура и возможности:</strong><br>' +
+            '• <strong>AI и аналитика:</strong> анализ блюд по фотографии, подсчёт КБЖУ и воды, генерация персональных планов и графиков веса в PDF/PNG (<code>reportlab</code>, <code>Pillow</code>, <code>Matplotlib</code>).<br>' +
+            '• <strong>Надёжность и биллинг:</strong> атомарное списание монет и оплата через ЮKassa / Telegram Stars, планировщик <code>APScheduler</code>, ежедневные WAL-safe бэкапы в Docker на VPS.<br><br>' +
+            '<a href="https://t.me/FitnesAssistantBot" target="_blank" rel="noopener noreferrer" style="color: var(--accent-secondary); text-decoration: underline; font-weight: 500;">Открыть @FitnesAssistantBot в Telegram &rarr;</a>'
+        },
+        'Дурак Clash': {
+            title: 'Дурак Clash',
+            tech: ['Python 3.12', 'Aiogram 3', 'SQLAlchemy 2', 'SQLite WAL', 'Playwright + Pillow', 'Docker / Pytest'],
+            desc: 'Многопользовательская игра в Подкидного и Переводного Дурака (2–6 игроков) в Telegram-группах через Inline-режим и стикеры.',
+            extra: '<strong>Архитектура и особенности:</strong><br>' +
+            '• <strong>Стикер-движок:</strong> 2 колоды (208 WebP-стикеров, сгенерированных через Playwright + Pillow), перехват ходов без Mini App и поддержка тем форума <code>(chat_id, thread_id)</code>.<br>' +
+            '• <strong>Геймификация и качество:</strong> 30 достижений, стрики, мировой рейтинг <code>/top</code>, работа без прав администратора в группах, 53 pytest-теста и 24/7 работа в Docker.<br><br>' +
+            '<a href="https://t.me/DurakClashBot" target="_blank" rel="noopener noreferrer" style="color: var(--accent-secondary); text-decoration: underline; font-weight: 500;">Открыть @DurakClashBot в Telegram &rarr;</a>'
+        },
+        'AI Knowledge Base': {
+            title: 'AI Knowledge Base & tg-kb-inbox',
+            tech: ['Python 3.12 stdlib', 'GitHub Contents API', 'Docker Alpine', 'Obsidian Vault', 'AI Agent Skill'],
+            desc: 'Приватная Obsidian-база знаний для проектов и ИИ-агентов с круглосуточным Docker-коллектором заметок из Telegram.',
+            extra: '<strong>Архитектура и особенности:</strong><br>' +
+            '• <strong>Zero-dependency бот:</strong> коллектор <code>tg-kb-inbox</code> написан на чистой стандартной библиотеке Python 3.12 в Docker Alpine.<br>' +
+            '• <strong>Пайплайн заметок:</strong> long polling 10 проектных тем (Forum Topics), сохранение текста и фото в репозиторий через GitHub Contents API и подтверждение реакцией в чате.<br>' +
+            '• <strong>Контекст для ИИ:</strong> единый граф решений и фиксов в Obsidian с токен-экономичным чтением через <code>_index.md</code>.'
         },
         'Портфолио инженера': {
             title: 'Портфолио инженера',
