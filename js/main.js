@@ -1,12 +1,12 @@
 // js/main.js
 
 document.addEventListener('DOMContentLoaded', () => {
-    // --- 💎 1. Логика переключения темы со сменой SVG-иконок ---
+    // --- 1. Логика переключения темы со сменой SVG-иконок ---
     const themeToggle = document.getElementById('theme-toggle');
     const html = document.documentElement;
 
-    const sunIconSvg = `<svg class="theme-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="5"></circle><line x1="12" y1="1" x2="12" y2="3"></line><line x1="12" y1="21" x2="12" y2="23"></line><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line><line x1="1" y1="12" x2="3" y2="12"></line><line x1="21" y1="12" x2="23" y2="12"></line><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line></svg>`;
-    const moonIconSvg = `<svg class="theme-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path></svg>`;
+    const sunIconSvg = `<svg class="icon theme-icon" width="15" height="15" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><g fill="none" stroke="currentColor" stroke-linejoin="round" stroke-linecap="round" stroke-width="1.5"><circle cx="12" cy="12" r="4.625"/><path d="M12 2.75V4.6"/><path d="M12 19.4V21.25"/><path d="M4.6 12L2.75 12"/><path d="M21.25 12L19.4 12"/><path d="M19.194 4.806L17.139 6.685"/><path d="M4.806 4.806L6.861 6.685"/><path d="M6.862 17.139L4.806 19.195"/><path d="M19.194 19.194L17.139 17.139"/></g></svg>`;
+    const moonIconSvg = `<svg class="icon theme-icon" width="15" height="15" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill="none" stroke="currentColor" stroke-linejoin="round" stroke-linecap="round" stroke-width="1.5" d="M12 21.25C17.109 21.25 21.25 17.109 21.25 12C21.25 11.572 20.609 11.501 20.387 11.868C19.334 13.61 17.422 14.775 15.238 14.775C11.917 14.775 9.225 12.083 9.225 8.763C9.225 6.578 10.39 4.666 12.132 3.613C12.499 3.391 12.428 2.75 12 2.75C6.891 2.75 2.75 6.891 2.75 12C2.75 17.109 6.891 21.25 12 21.25Z"/></svg>`;
 
     const savedTheme = localStorage.getItem('theme');
     const systemPrefersDark = window.matchMedia('(prefers-color-scheme: dark)').matches;
@@ -34,16 +34,13 @@ document.addEventListener('DOMContentLoaded', () => {
         });
     }
 
-    // --- 💎 2. Универсальное модальное окно (Проекты и Документы) ---
+    // --- 2. Универсальное модальное окно (Проекты и Документы) ---
     const modalOverlay = document.createElement('div');
     modalOverlay.className = 'modal-overlay';
     modalOverlay.innerHTML = `
         <div class="modal-card" role="dialog" aria-modal="true" aria-labelledby="modal-title" style="max-width: 820px; max-height: 90vh; overflow-y: auto;">
             <button class="modal-close" aria-label="Закрыть модальное окно">
-                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                    <line x1="18" y1="6" x2="6" y2="18"></line>
-                    <line x1="6" y1="6" x2="18" y2="18"></line>
-                </svg>
+                <svg class="icon" width="18" height="18" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><g fill="none" stroke="currentColor" stroke-linejoin="round" stroke-linecap="round" stroke-width="1.5"><path d="M18.481 5.525L5.531 18.475"/><path d="M18.475 18.475L5.525 5.525"/></g></svg>
             </button>
             <h2 class="card-title" id="modal-title" style="font-size: var(--text-2xl); margin-top: 4px;"></h2>
             <div class="card-tech" id="modal-tech" style="margin: var(--space-sm) 0 var(--space-md);"></div>
@@ -86,7 +83,7 @@ document.addEventListener('DOMContentLoaded', () => {
         if (e.key === 'Escape' && modalOverlay.classList.contains('active')) closeModal();
     });
 
-    // --- 💎 2.1 Открытие проектов в модальном окне ---
+    // --- 2.1 Открытие проектов в модальном окне ---
     const projectDetails = {
         'РемонтTrack': {
             title: 'РемонтTrack',
@@ -108,7 +105,7 @@ document.addEventListener('DOMContentLoaded', () => {
             '• <strong>Liquid Glass &amp; 60 fps:</strong> кастомный HLSL-шейдер преломления и физика <code>Morph / RubberStack / JellySlider</code>.<br>' +
             '• <strong>Медиа и система:</strong> SMTC-плеер, живой WASAPI FFT-эквалайзер, погода MET Norway, системный монитор, буфер, OCR и полка файлов.<br>' +
             '• <strong>AI Hub и безопасность:</strong> интеграция с OpenCode, Claude Code и Codex через локальный мост хуков, шифрование токенов через Windows DPAPI и автообновление по SHA-256.<br><br>' +
-            '<a href="https://github.com/mmmatveyz/OpenIsland" target="_blank" rel="noopener noreferrer" style="color: var(--accent-secondary); text-decoration: underline; font-weight: 500;">Репозиторий OpenIsland на GitHub &rarr;</a>'
+            '<a href="https://github.com/mmmatveyz/OpenIsland" target="_blank" rel="noopener noreferrer" style="color: var(--accent-secondary); display: inline-flex; align-items: center; gap: 4px; font-weight: 500;"><span style="text-decoration: underline;">Репозиторий OpenIsland на GitHub</span><svg class="icon" width="14" height="14" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill="none" stroke="currentColor" stroke-linejoin="round" stroke-linecap="round" stroke-width="1.5" d="M6.45 17.55L17.55 6.45M17.55 14.775V6.45H9.225"/></svg></a>'
         },
         'VoltGroup': {
             title: 'VoltGroup',
@@ -118,7 +115,7 @@ document.addEventListener('DOMContentLoaded', () => {
             '• <strong>Калькулятор и документы:</strong> расчёт по 81 позиции прайса с автоматической генерацией КП, договора, сметы и акта.<br>' +
             '• <strong>CRM-бот и личный кабинет:</strong> бэкенд на Python/Flask + gspread (Google Таблицы), загрузка фотоотчётов в Cloudinary и сквозная UTM-атрибуция.<br>' +
             '• <strong>Качество и надёжность:</strong> 66 автопроверок перед релизом и чистый статический фронтенд без сборщиков.<br><br>' +
-            '<a href="https://voltgroup-spb.ru" target="_blank" rel="noopener noreferrer" style="color: var(--accent-secondary); text-decoration: underline; font-weight: 500;">Перейти на voltgroup-spb.ru &rarr;</a>'
+            '<a href="https://voltgroup-spb.ru" target="_blank" rel="noopener noreferrer" style="color: var(--accent-secondary); display: inline-flex; align-items: center; gap: 4px; font-weight: 500;"><span style="text-decoration: underline;">Перейти на voltgroup-spb.ru</span><svg class="icon" width="14" height="14" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill="none" stroke="currentColor" stroke-linejoin="round" stroke-linecap="round" stroke-width="1.5" d="M6.45 17.55L17.55 6.45M17.55 14.775V6.45H9.225"/></svg></a>'
         },
         'FitnesAssistantBot': {
             title: 'FitnesAssistantBot',
@@ -127,7 +124,7 @@ document.addEventListener('DOMContentLoaded', () => {
             extra: '<strong>Архитектура и возможности:</strong><br>' +
             '• <strong>AI и аналитика:</strong> анализ блюд по фотографии, подсчёт КБЖУ и воды, генерация персональных планов и графиков веса в PDF/PNG (<code>reportlab</code>, <code>Pillow</code>, <code>Matplotlib</code>).<br>' +
             '• <strong>Надёжность и биллинг:</strong> атомарное списание монет и оплата через ЮKassa / Telegram Stars, планировщик <code>APScheduler</code>, ежедневные WAL-safe бэкапы в Docker на VPS.<br><br>' +
-            '<a href="https://t.me/FitnesAssistantBot" target="_blank" rel="noopener noreferrer" style="color: var(--accent-secondary); text-decoration: underline; font-weight: 500;">Открыть @FitnesAssistantBot в Telegram &rarr;</a>'
+            '<a href="https://t.me/FitnesAssistantBot" target="_blank" rel="noopener noreferrer" style="color: var(--accent-secondary); display: inline-flex; align-items: center; gap: 4px; font-weight: 500;"><span style="text-decoration: underline;">Открыть @FitnesAssistantBot в Telegram</span><svg class="icon" width="14" height="14" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill="none" stroke="currentColor" stroke-linejoin="round" stroke-linecap="round" stroke-width="1.5" d="M6.45 17.55L17.55 6.45M17.55 14.775V6.45H9.225"/></svg></a>'
         },
         'Дурак Clash': {
             title: 'Дурак Clash',
@@ -136,7 +133,7 @@ document.addEventListener('DOMContentLoaded', () => {
             extra: '<strong>Архитектура и особенности:</strong><br>' +
             '• <strong>Стикер-движок:</strong> 2 колоды (208 WebP-стикеров, сгенерированных через Playwright + Pillow), перехват ходов без Mini App и поддержка тем форума <code>(chat_id, thread_id)</code>.<br>' +
             '• <strong>Геймификация и качество:</strong> 30 достижений, стрики, мировой рейтинг <code>/top</code>, работа без прав администратора в группах, 53 pytest-теста и 24/7 работа в Docker.<br><br>' +
-            '<a href="https://t.me/DurakClashBot" target="_blank" rel="noopener noreferrer" style="color: var(--accent-secondary); text-decoration: underline; font-weight: 500;">Открыть @DurakClashBot в Telegram &rarr;</a>'
+            '<a href="https://t.me/DurakClashBot" target="_blank" rel="noopener noreferrer" style="color: var(--accent-secondary); display: inline-flex; align-items: center; gap: 4px; font-weight: 500;"><span style="text-decoration: underline;">Открыть @DurakClashBot в Telegram</span><svg class="icon" width="14" height="14" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill="none" stroke="currentColor" stroke-linejoin="round" stroke-linecap="round" stroke-width="1.5" d="M6.45 17.55L17.55 6.45M17.55 14.775V6.45H9.225"/></svg></a>'
         },
         'AI Knowledge Base': {
             title: 'AI Knowledge Base & tg-kb-inbox',
@@ -182,7 +179,7 @@ document.addEventListener('DOMContentLoaded', () => {
         });
     });
 
-    // --- 💎 2.2 Открытие документов и дипломов в модальном окне ---
+    // --- 2.2 Открытие документов и дипломов в модальном окне ---
     document.addEventListener('click', (e) => {
         const btn = e.target.closest('.doc-modal-btn');
         if (btn) {
@@ -212,7 +209,7 @@ document.addEventListener('DOMContentLoaded', () => {
     const yearEl = document.getElementById('year');
     if (yearEl) yearEl.textContent = new Date().getFullYear();
 
-    // --- 💎 4. Мобильное меню ---
+    // --- 4. Мобильное меню ---
     const menuToggle = document.querySelector('.menu-toggle');
     const nav = document.querySelector('.nav');
     if (menuToggle && nav) {
@@ -222,13 +219,13 @@ document.addEventListener('DOMContentLoaded', () => {
         });
     }
 
-    // --- 💎 5. Активная ссылка в меню ---
+    // --- 5. Активная ссылка в меню ---
     const currentPath = window.location.pathname.split('/').pop() || 'index.html';
     document.querySelectorAll('.nav-link').forEach(link => {
         if (link.getAttribute('href') === currentPath) link.classList.add('active');
     });
 
-    // --- 💎 7. Баннер согласия с Cookie ---
+    // --- 7. Баннер согласия с Cookie ---
     const cookieBanner = document.getElementById('cookie-banner');
     const acceptCookiesBtn = document.getElementById('accept-cookies');
 
@@ -250,7 +247,7 @@ document.addEventListener('DOMContentLoaded', () => {
         });
     }
 
-    // --- 🗂️ Табы внутри карточек проектов ---
+    // --- Табы внутри карточек проектов ---
     document.querySelectorAll('.card, .bento-card, .project-card').forEach(card => {
         const tabBtns = card.querySelectorAll('.project-tab-btn, .segmented-tab-btn');
         const tabPanes = card.querySelectorAll('.tab-pane');
@@ -270,7 +267,7 @@ document.addEventListener('DOMContentLoaded', () => {
         });
     });
 
-    // --- 🗂️ Фильтрация портфолио ---
+    // --- Фильтрация портфолио ---
     const filterBtns = document.querySelectorAll('.filter-btn');
     const projectCards = document.querySelectorAll('.projects-grid .card, .projects-grid .bento-card, .projects-grid .project-card, .bento-grid .project-card');
 
@@ -311,7 +308,7 @@ document.addEventListener('DOMContentLoaded', () => {
         }
     }
 
-    // --- 🎥 Оптимизация воспроизведения видео при скролле ---
+    // --- Оптимизация воспроизведения видео при скролле ---
     const projectVideos = document.querySelectorAll('.project-screenshot video, .project-preview-wrapper video');
     if (projectVideos.length > 0 && 'IntersectionObserver' in window) {
         const videoObserver = new IntersectionObserver((entries) => {
@@ -328,7 +325,7 @@ document.addEventListener('DOMContentLoaded', () => {
         projectVideos.forEach(video => videoObserver.observe(video));
     }
 
-    // --- 💎 11. Пасхалка: Инженерная консоль диагностики ---
+    // --- 11. Пасхалка: Инженерная консоль диагностики ---
     const logo = document.querySelector('.logo');
     let clickCount = 0;
     let clickTimer;
@@ -388,7 +385,7 @@ document.addEventListener('DOMContentLoaded', () => {
         });
     }
 
-    // --- 💎 12. Обработка форм с антиспамом (Honeypot + Time-gate + предотвращение дублирования) ---
+    // --- 12. Обработка форм с антиспамом (Honeypot + Time-gate + предотвращение дублирования) ---
     const pageLoadTimestamp = Date.now();
 
     function setupForm(formId, successMsgText) {
@@ -398,7 +395,7 @@ document.addEventListener('DOMContentLoaded', () => {
         form.addEventListener('submit', (e) => {
             e.preventDefault();
 
-            // 🛡️ Антиспам-проверка 1: Honeypot ловушка
+            // Антиспам-проверка 1: Honeypot ловушка
             const trap = form.querySelector('input[name="_hp_trap"]');
             if (trap && trap.value.trim() !== '') {
                 console.warn('Bot submission blocked.');
@@ -406,7 +403,7 @@ document.addEventListener('DOMContentLoaded', () => {
                 return;
             }
 
-            // 🛡️ Антиспам-проверка 2: Time-gate (блокировка мгновенной бот-отправки)
+            // Антиспам-проверка 2: Time-gate (блокировка мгновенной бот-отправки)
             if (Date.now() - pageLoadTimestamp < 1500) {
                 console.warn('Submission too fast, blocked.');
                 return;
